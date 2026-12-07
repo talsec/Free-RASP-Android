@@ -1,9 +1,10 @@
 [versions]
 agp = "9.5.3"
 activityCompose = "1.13.0"
-composeBom = "2026.12.00"
+# noinspection GradleDependency (minSdk)
+composeBom = "2026.09.00"
 coreKtx = "1.19.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 lifecycleRuntimeKtx = "2.11.1"
 talsecPlugin = "1.1.0"
 
