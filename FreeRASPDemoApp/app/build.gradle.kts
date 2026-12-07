@@ -32,7 +32,7 @@ android {
     }
 
     talsec {
-        sdkVersion = "20.0.1"
+        sdkVersion = "20.1.0"
         // offlineToken = "..." // optional
         // platform = "Flutter" // optional
     }
